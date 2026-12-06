@@ -39,3 +39,9 @@ title: 後藤 圭祐 | 研究紹介
 ## 連絡先
 
 cnj14053@ict.nitech.ac.jp
+
+## 先行研究
+
+- Audio-Visual Deception Detection: DOLOS Dataset and Parameter-Efficient Crossmodal Learning (ICCV 2023)
+  - GitHub: https://github.com/NMS05/Audio-Visual-Deception-Detection-DOLOS-Dataset-and-Parameter-Efficient-Crossmodal-Learning
+  - 論文: https://arxiv.org/abs/2303.12745
